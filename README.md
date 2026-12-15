@@ -60,7 +60,7 @@ Watch on the sites you already use. AniList and MyAnimeList update themselves.
 | **Windows** 10 and 11 | Get the `.exe` from the [latest release](https://github.com/VanshajR/ashiato/releases/latest). If Windows warns about an unknown publisher: **More info**, then **Run anyway**. |
 | **Linux** | `curl -fsSL https://apt.anikit.cc/install.sh \| sh` (signed apt repository) |
 | **Android** | Get the `.apk` from the [latest release](https://github.com/VanshajR/ashiato/releases/latest) and allow installs from your browser. |
-| **Browser extension** | Get `ashiato-0.1.0-chromium.zip` or `ashiato-0.1.0-firefox.zip` from the [latest release](https://github.com/VanshajR/ashiato/releases/latest) and load unpacked in your browser's Extensions page. |
+| **Browser extension** | Get `ashiato-0.1.0-chromium.zip` or `ashiato-0.1.0-firefox.zip` from the [latest release](https://github.com/VanshajR/ashiato/releases/latest). Chrome, Edge and Brave: unzip and use **Load unpacked** on the folder in Extensions (Developer mode). Normal Firefox: loads temporarily via `about:debugging` > **This Firefox** > **Load Temporary Add-on**, and removes it on restart. |
 
 ## Contact
 
