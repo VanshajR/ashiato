@@ -4,7 +4,7 @@
 
 ### The anime app that does your list for you
 
-Watch on the sites you already use. AniList and MyAnimeList update themselves.
+Watch on the sites you already use — even YouTube. AniList and MyAnimeList update themselves.
 
 [![Latest release](https://img.shields.io/github/v/release/VanshajR/ashiato?style=for-the-badge&color=c4533a&label=release)](https://github.com/VanshajR/ashiato/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/VanshajR/ashiato/total?style=for-the-badge&color=2b2925)](https://github.com/VanshajR/ashiato/releases)
