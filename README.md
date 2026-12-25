@@ -9,6 +9,7 @@ Watch on the sites you already use — even YouTube. AniList and MyAnimeList upd
 [![Latest release](https://img.shields.io/github/v/release/VanshajR/ashiato?style=for-the-badge&color=c4533a&label=release)](https://github.com/VanshajR/ashiato/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/VanshajR/ashiato/total?style=for-the-badge&color=2b2925)](https://github.com/VanshajR/ashiato/releases)
 [![Stars](https://img.shields.io/github/stars/VanshajR/ashiato?style=for-the-badge&color=2b2925)](https://github.com/VanshajR/ashiato/stargazers)
+[![Join the Discord](https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wqNue5nsPN)
 
 <a href="https://apps.microsoft.com/detail/9NDQ8B8K1WFS?cid=ashiato-github"><picture><source media="(prefers-color-scheme: dark)" srcset="shots/ms-store-light.svg"><img src="shots/ms-store-dark.svg" alt="Download from the Microsoft Store" width="161" height="44"></picture></a>
 
