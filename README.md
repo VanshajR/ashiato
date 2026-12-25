@@ -12,6 +12,8 @@ Watch on the sites you already use — even YouTube. AniList and MyAnimeList upd
 
 <a href="https://apps.microsoft.com/detail/9NDQ8B8K1WFS?cid=ashiato-github"><picture><source media="(prefers-color-scheme: dark)" srcset="shots/ms-store-light.svg"><img src="shots/ms-store-dark.svg" alt="Download from the Microsoft Store" width="161" height="44"></picture></a>
 
+Coming to more official app stores soon.
+
 **[Download](https://github.com/VanshajR/ashiato/releases/latest)** · [Website](https://ashiato.anikit.cc) · [AniKit](https://anikit.cc) · [Discord](https://discord.gg/wqNue5nsPN) · [Report a bug](https://github.com/VanshajR/ashiato/issues)
 
 <img src="shots/g-home-dark.webp" alt="Ashiato's home screen" width="90%">
