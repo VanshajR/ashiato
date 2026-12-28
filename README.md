@@ -65,7 +65,7 @@ Coming to more official app stores soon.
 | **Windows** 10 and 11 | Get it from the [Microsoft Store](https://apps.microsoft.com/detail/9NDQ8B8K1WFS?cid=ashiato-github): no warning, and the Store keeps it updated. Or get the `.exe` from the [latest release](https://github.com/VanshajR/ashiato/releases/latest). If Windows warns about an unknown publisher: **More info**, then **Run anyway**. |
 | **Linux** | `curl -fsSL https://apt.anikit.cc/install.sh \| sh` (signed apt repository) |
 | **Android** | Get the `.apk` from the [latest release](https://github.com/VanshajR/ashiato/releases/latest) and allow installs from your browser. |
-| **Browser extension** | Get the file ending in `-chromium.zip` or `-firefox.zip` from the [latest release](https://github.com/VanshajR/ashiato/releases/latest). Chrome, Edge and Brave: unzip and use **Load unpacked** on the folder in Extensions (Developer mode). Normal Firefox: loads temporarily via `about:debugging` > **This Firefox** > **Load Temporary Add-on**, and removes it on restart. |
+| **Browser extension** | Firefox (140 or newer, on a computer): install it from [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/ashiato-by-anikit/), which also keeps it updated. Chrome, Edge and Brave: get [ashiato-0.1.2-chromium.zip](https://github.com/VanshajR/ashiato/releases/download/v0.1.2/ashiato-0.1.2-chromium.zip), unzip and use **Load unpacked** on the folder in Extensions (Developer mode). |
 
 ## Contact
 
