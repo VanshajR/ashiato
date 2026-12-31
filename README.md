@@ -65,7 +65,7 @@ Coming to more official app stores soon.
 | **Windows** 10 and 11 | Get it from the [Microsoft Store](https://apps.microsoft.com/detail/9NDQ8B8K1WFS?cid=ashiato-github): no warning, and the Store keeps it updated. Or get the `.exe` from the [latest release](https://github.com/VanshajR/ashiato/releases/latest). If Windows warns about an unknown publisher: **More info**, then **Run anyway**. |
 | **Linux** | `curl -fsSL https://apt.anikit.cc/install.sh \| sh` (signed apt repository) |
 | **Android** | Get the `.apk` from the [latest release](https://github.com/VanshajR/ashiato/releases/latest) and allow installs from your browser. |
-| **Browser extension** | Chrome, Edge, Brave and other Chromium browsers: install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/ashiato-by-anikit/cpddoanfmokiojfcoafmmheblempkgib). Firefox (140 or newer, on a computer): install it from [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/ashiato-by-anikit/). Both keep it updated. |
+| **Browser extension** | Chrome, Brave and other Chromium browsers: install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/ashiato-by-anikit/cpddoanfmokiojfcoafmmheblempkgib). Edge: install it from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/epogpaogepdhlcgnonjepeldepjogjfb). Firefox (140 or newer, on a computer): install it from [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/ashiato-by-anikit/). Your browser keeps it updated. |
 
 ## Contact
 
